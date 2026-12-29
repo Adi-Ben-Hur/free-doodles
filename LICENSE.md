@@ -1,6 +1,6 @@
 # License for the free doodles
 
-Copyright © Adi Ben-Hur. This license covers the doodles in this repository, in every file format, and the list in `doodles.json`.
+Copyright © Adi Ben-Hur. This license covers the doodles in this repository, still and moving, in every file format, and the list in `doodles.json`.
 
 ## You can
 
